@@ -133,7 +133,7 @@ const MENOS_MOVIMENTO = window.matchMedia("(prefers-reduced-motion: reduce)").ma
 (function () {
   if (MENOS_MOVIMENTO || !("IntersectionObserver" in window)) return;
   const alvos = document.querySelectorAll(
-    "section h2, .body > p, .areas li, .ev li, .post, .more, .contacts li"
+    "section h2, .body > p, .sub, .areas li, .ev li, .timeline li, .post, .more, .contacts li"
   );
   const obs = new IntersectionObserver(entradas => {
     entradas.forEach(e => {
@@ -147,6 +147,20 @@ const MENOS_MOVIMENTO = window.matchMedia("(prefers-reduced-motion: reduce)").ma
     el.classList.add("reveal");
     obs.observe(el);
   });
+})();
+
+
+/* ---------- Linha do tempo: a linha azul "enche" conforme a rolagem ---------- */
+(function () {
+  const linha = document.querySelector(".timeline");
+  if (!linha || MENOS_MOVIMENTO) return;
+  function atualizar() {
+    const r = linha.getBoundingClientRect();
+    const feito = (window.innerHeight * .6 - r.top) / r.height;
+    linha.style.setProperty("--progresso", Math.max(0, Math.min(1, feito)) * 100 + "%");
+  }
+  window.addEventListener("scroll", atualizar, { passive: true });
+  atualizar();
 })();
 
 
