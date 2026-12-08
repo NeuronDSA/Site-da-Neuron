@@ -51,8 +51,11 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="#inicio"><svg aria-hidden="true"><use href="#logo"/></svg>Neuron</a>
-    <nav aria-label="Seções">
+    <!-- Botão de menu: só aparece no celular -->
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <nav aria-label="Seções" id="menu">
       <a href="#sobre">Sobre</a>
+      <a href="#historia">História</a>
       <a href="#eventos">Eventos</a>
       <a href="#conteudo">Conteúdo</a>
       <a href="#participe">Participe</a>
@@ -64,16 +67,37 @@
 
 <main id="inicio">
 
-  <!-- ================= SEÇÃO: ABERTURA ================= -->
+  <!-- ================= SEÇÃO: ABERTURA =================
+       O fundo com a rede animada é desenhado pelo js/main.js (não precisa mexer).
+       As palavras que trocam sozinhas ficam em data-palavras, separadas por "|". -->
+  <div class="hero-bg">
+  <canvas class="rede" aria-hidden="true"></canvas>
   <div class="wrap hero">
     <div>
+      <p class="kicker">Entidade estudantil · FEA-RP USP</p>
       <h1>Neuron: Data Science &amp; Artificial Intelligence</h1>
+      <p class="rotate" aria-live="off">Transformamos <span class="word" data-palavras="dados em decisões|curiosidade em projetos|estudantes em profissionais|perguntas em modelos">dados em decisões</span></p>
       <p class="lead">Entidade estudantil dedicada a formar mentes criativas e capazes de transformar dados em estratégias impactantes.</p>
       <p class="where"><span>FEA-RP</span><span>Universidade de São Paulo</span><span>Ribeirão Preto</span></p>
     </div>
     <div class="mark" role="img" aria-label="Logo da Neuron: rede de nós conectados">
       <svg viewBox="-16 -16 264 268" id="markSvg"><use href="#logo"/></svg>
     </div>
+  </div>
+  <a class="scroll-cue" href="#sobre" aria-label="Rolar para Sobre"></a>
+  </div>
+
+  <!-- ================= FAIXA DE TEMAS =================
+       Faixa que desliza com os temas da Neuron. Para mudar, edite os <li>.
+       (A lista aparece duas vezes para o movimento ficar contínuo:
+       mude as duas iguais.) -->
+  <div class="faixa" aria-label="Temas da Neuron">
+    <ul>
+      <li>Python</li><li>Machine Learning</li><li>Data Analytics</li><li>People Analytics</li><li>Quantum</li><li>Inteligência Artificial</li><li>Estatística</li><li>Visualização de dados</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li>Python</li><li>Machine Learning</li><li>Data Analytics</li><li>People Analytics</li><li>Quantum</li><li>Inteligência Artificial</li><li>Estatística</li><li>Visualização de dados</li>
+    </ul>
   </div>
 
 
@@ -95,6 +119,91 @@
           <li><span>Área</span>Quantum</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+
+  <!-- ================= SEÇÃO: HISTÓRIA (LINHA DO TEMPO) =================
+       Cada marco é um bloco <li> ... </li>, do mais antigo para o mais novo.
+       Para adicionar um marco, copie o MODELO, cole no FIM da lista e troque os textos.
+       A imagem é opcional: apague a linha <img> se não tiver. Se a imagem
+       sair do ar, ela some sozinha e o texto continua.
+       Dica: para não depender de outros sites, envie a imagem para a pasta
+       assets/ e use src="assets/nome-da-imagem.jpg".
+
+       MODELO:
+        <li>
+          <time datetime="2027-03">mar 2027</time>
+          <div class="marco">
+            <h3>Nome do marco</h3>
+            <p>O que aconteceu, em uma ou duas frases.</p>
+            <img src="assets/foto.jpg" alt="Descrição da imagem" loading="lazy" onerror="this.remove()">
+            <a class="fonte" href="LINK">Ver registro</a>
+          </div>
+        </li>
+  -->
+  <section id="historia">
+    <div class="wrap row">
+      <div>
+        <h2>Nossa história</h2>
+        <p class="sub">De um grupo de estudantes em 2018 a semanas inteiras de dados e IA na FEA-RP.</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2018">2018</time>
+          <div class="marco">
+            <h3>Nasce a Neuron</h3>
+            <p>Estudantes da USP de Ribeirão Preto fundam a Neuron: Data Science &amp; Artificial Intelligence, para ensinar e democratizar ciência de dados e inteligência artificial entre estudantes e o público.</p>
+            
+            
+          </div>
+        </li>
+        <li>
+          <time datetime="2019-05-21">mai 2019</time>
+          <div class="marco">
+            <h3>Data Science Talks, em São Paulo</h3>
+            <p>Primeira edição do evento, no IME-USP, organizada com o Grupo Turing e a Curso-R. Palestras sobre machine learning e deep learning, com Renato Vicente (IME-USP e Serasa Experian) e Cassiano Casagrande (MVisia).</p>
+            <img src="https://images.sympla.com.br/5ce319810f9de-lg.png" alt="Cartaz do Data Science Talks com as logos de Neuron, Curso-R e Grupo Turing" loading="lazy" onerror="this.remove()">
+            <a class="fonte" href="https://www.sympla.com.br/data-science-talks__517653">Ver registro</a>
+          </div>
+        </li>
+        <li>
+          <time datetime="2019-09-28">set 2019</time>
+          <div class="marco">
+            <h3>Data Science AGRO</h3>
+            <p>Tarde de palestras no Supera Parque sobre ciência de dados e IA aplicadas ao agronegócio, com pesquisadores da UNESP, do LabMET, da @Tech e da Serasa Experian.</p>
+            <img src="https://images.sympla.com.br/5d70064481d84-lg.jpg" alt="Cartaz do evento Data Science AGRO" loading="lazy" onerror="this.remove()">
+            <a class="fonte" href="https://www.sympla.com.br/data-science-agro__635817">Ver registro</a>
+          </div>
+        </li>
+        <li>
+          <time datetime="2020-03-11">mar 2020</time>
+          <div class="marco">
+            <h3>1ª Neuron Talks</h3>
+            <p>Palestras e workshops de Data Science, Machine Learning e IA no Auditório Ivo Torres da FEA-RP, para aproximar estudantes, mercado e academia em Ribeirão Preto.</p>
+            <img src="https://images.sympla.com.br/5e5d2b9998152-lg.png" alt="Cartaz da Neuron Talks sobre Inteligência Artificial" loading="lazy" onerror="this.remove()">
+            <a class="fonte" href="https://www.sympla.com.br/inteligencia-artificial----neuron-talks__808930">Ver registro</a>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-02-26">fev 2026</time>
+          <div class="marco">
+            <h3>Open Neuron 2026</h3>
+            <p>Encontro aberto na FEA-RP para apresentar as áreas da entidade a novos interessados, com coffee break e sorteios, para quem quer fazer parte.</p>
+            <img src="https://images.sympla.com.br/69a0a4776e561-lg.png" alt="Cartaz do Open Neuron DSAI 2026" loading="lazy" onerror="this.remove()">
+            <a class="fonte" href="https://www.sympla.com.br/evento/open-neuron-dsai/3326393">Ver registro</a>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-10-19">out 2026</time>
+          <div class="marco">
+            <h3>AI &amp; Data Week (ADW 2026)</h3>
+            <p>Semana temática de 19 a 23 de outubro no espaço Teias da FEARP, com palestras, networking e um Datathon em parceria com a Solana Superteam BR e a SIA.</p>
+            <img src="https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/u3/46956f8d-90e2-42a7-b93c-ea558d7e5520.png" alt="Cartaz do Datathon da ADW 2026" loading="lazy" onerror="this.remove()">
+            <a class="fonte" href="https://www.fearp.usp.br/institucional/comunicacao/eventos/neuron-dsai-promove-semana-tematica-sobre-inteligencia-artificial-e-ciencia-de-dados">Ver registro</a>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
@@ -218,7 +327,7 @@
   </div>
 </footer>
 
-<!-- Animação da logo (opcional: apague esta linha para desligar) -->
+<!-- Animações do site (opcional: apague esta linha para deixar o site parado) -->
 <script src="js/main.js"></script>
 </body>
 </html>
