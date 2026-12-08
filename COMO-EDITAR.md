@@ -123,6 +123,34 @@ Use códigos de cor no formato `#RRGGBB`. Pra escolher uma cor, pesquise "color 
 
 Para mudanças grandes, ao clicar em **Commit changes...** escolha **Create a new branch for this commit and start a pull request**. Assim outra pessoa revisa antes de a mudança ir pro ar. Depois de aprovado, clique em **Merge pull request**.
 
+## 12. Adicionar um marco na História (linha do tempo)
+
+Arquivo: `index.html` → procure `SEÇÃO: HISTÓRIA`. Os marcos vão do mais antigo para o mais novo; cole o novo **no fim** da lista `<ol class="timeline">`:
+
+```html
+<li>
+  <time datetime="2027-03">mar 2027</time>
+  <div class="marco">
+    <h3>Nome do marco</h3>
+    <p>O que aconteceu, em uma ou duas frases.</p>
+    <img src="assets/foto.jpg" alt="Descrição da imagem" loading="lazy" onerror="this.remove()">
+    <a class="fonte" href="LINK">Ver registro</a>
+  </div>
+</li>
+```
+
+- A imagem e o link "Ver registro" são opcionais: apague a linha se não tiver.
+- As imagens atuais são os cartazes dos eventos, carregados direto do Sympla e do Luma. Se algum sair do ar, ele some sozinho e o texto continua. Para não depender desses sites, envie a imagem para a pasta `assets` (receita 9) e troque o `src`.
+
+## 13. Mudar as partes animadas
+
+- **Frases que trocam na abertura** ("Transformamos dados em decisões..."): em `index.html`, procure `data-palavras`. As frases ficam separadas por `|`.
+- **Faixa de temas que desliza** (Python, Machine Learning...): em `index.html`, procure `FAIXA DE TEMAS`. A lista aparece duas vezes; mude as duas iguais.
+- **Rede animada no fundo da abertura**: em `js/main.js`, ajuste `QUANTIDADE` (mais ou menos pontos) e `DISTANCIA` (alcance das linhas).
+- **Deixar o site parado:** em `index.html`, apague a linha `<script src="js/main.js"></script>` (perto do fim). O site continua funcionando, só sem movimento.
+
+Quem configurou o celular ou o computador para "reduzir movimento" já vê o site sem animações, automaticamente.
+
 ---
 
 ## Problemas comuns
