@@ -16,7 +16,7 @@ O site é feito só com HTML, CSS e um pouco de JavaScript. **Não precisa insta
 |---|---|---|
 | `index.html` | **Todo o texto do site**: sobre, história, eventos, posts, contatos | Quase sempre é aqui |
 | `css/style.css` | Cores, fontes, tamanhos e espaçamentos | Mudar o visual |
-| `js/main.js` | Animações: bolinha na logo, rede no fundo da abertura, frases que trocam, efeitos ao rolar, menu do celular | Raramente |
+| `js/main.js` | Animações: rede no fundo da abertura, frases que trocam, efeitos ao rolar, menu do celular | Raramente |
 | `assets/logo.svg` | Logo da Neuron em vetor (também é o ícone da aba) | Trocar a logo |
 | `COMO-EDITAR.md` | Receitas passo a passo (adicionar evento, post, etc.) | Leia antes de editar |
 | `.nojekyll` | Arquivo técnico do GitHub Pages | Não apague |
