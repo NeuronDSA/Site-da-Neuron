@@ -2,8 +2,8 @@
 
 Site da **Neuron**, entidade estudantil de Data Science & Artificial Intelligence da FEA-RP, Universidade de São Paulo, Ribeirão Preto.
 
-- **Site no ar:** https://neurondsa.github.io/Site-da-Neuron/
-- **Repositório:** https://github.com/NeuronDSA/Site-da-Neuron (organização da Neuron no GitHub)
+- **Site no ar:** https://neurondsa.github.io/
+- **Repositório:** https://github.com/NeuronDSA/neurondsa.github.io (organização da Neuron no GitHub)
 - **Instagram:** [@neurondsai](https://www.instagram.com/neurondsai/)
 
 O site é feito só com HTML, CSS e um pouco de JavaScript. **Não precisa instalar nada, nem usar programação avançada, nem qualquer ferramenta de IA** para editar: dá pra fazer tudo pelo navegador, aqui no GitHub.
@@ -14,9 +14,9 @@ O site é feito só com HTML, CSS e um pouco de JavaScript. **Não precisa insta
 
 | Arquivo | O que tem | Quando mexer |
 |---|---|---|
-| `index.html` | **Todo o texto do site**: sobre, eventos, posts, contatos | Quase sempre é aqui |
+| `index.html` | **Todo o texto do site**: sobre, história, eventos, posts, contatos | Quase sempre é aqui |
 | `css/style.css` | Cores, fontes, tamanhos e espaçamentos | Mudar o visual |
-| `js/main.js` | Animação da bolinha na logo | Raramente |
+| `js/main.js` | Animações: bolinha na logo, rede no fundo da abertura, frases que trocam, efeitos ao rolar, menu do celular | Raramente |
 | `assets/logo.svg` | Logo da Neuron em vetor (também é o ícone da aba) | Trocar a logo |
 | `COMO-EDITAR.md` | Receitas passo a passo (adicionar evento, post, etc.) | Leia antes de editar |
 | `.nojekyll` | Arquivo técnico do GitHub Pages | Não apague |
@@ -80,7 +80,7 @@ Para a passagem de gestão:
 2. Deixe sempre **pelo menos duas pessoas como Owner**, para a entidade nunca perder o acesso.
 3. Antes de sair, remova a si mesmo ou mude seu papel para **Member**.
 
-O site é publicado pelo GitHub Pages (**Settings → Pages**, branch `main`, pasta `/ (root)`). Se um dia quiserem o endereço sem o `/Site-da-Neuron`, renomeiem o repositório para `neurondsa.github.io`.
+O site é publicado pelo GitHub Pages (**Settings → Pages**, branch `main`, pasta `/ (root)`). O repositório se chama `neurondsa.github.io` justamente para o site ficar em https://neurondsa.github.io/. **Não renomeie**, senão o endereço muda.
 
 Histórico: o site começou no repositório pessoal `Caroliny5/neuron-site` e foi trazido para cá com todo o histórico de alterações.
 
