@@ -83,7 +83,6 @@ nav a:hover { color: var(--ink); }
 .where span { color: var(--mute); }
 .mark { color: var(--ink); justify-self: center; width: min(100%, 340px); }
 .mark svg { width: 100%; height: auto; display: block; }
-.mark .pulse { fill: var(--acc); }  /* bolinha animada que percorre a logo */
 
 
 /* ---------- Seções (título à esquerda, conteúdo à direita) ---------- */
@@ -162,10 +161,9 @@ footer .brand svg { width: 22px; height: 22px; }
   nav { gap: 2px 16px; }
 }
 
-/* Quem desativou animações no sistema não vê a bolinha animada */
+/* Quem desativou animações no sistema não tem rolagem suave */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .mark .pulse { display: none; }
 }
 
 
